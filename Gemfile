@@ -61,4 +61,4 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-gem 'carrierwave', '~> 2.0'
+gem 'carrierwave', '~> 3.1'
