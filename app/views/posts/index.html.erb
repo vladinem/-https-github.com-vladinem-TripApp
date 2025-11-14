@@ -1,0 +1,19 @@
+<div class="container">
+  <div class="row">
+    <% @posts.each_with_index do |post, index| %>
+      <div class="col-md-3">
+        <div class="thumbnail">
+          <a href="<%= post.image.url %>" data-toggle="lightbox" data-gallery="gallery" data-title="<%= post.title %>">
+            <%= image_tag(post.image.url, class: 'img-thumbnail', style: 'height: 200px; width: 100%; object-fit: cover;') %>
+          </a>
+          <div class="caption">
+            <h4><%= post.title %></h4>
+          </div>
+        </div>
+      </div>
+      <% if (index + 1) % 4 == 0 %>
+        </div><div class="row">
+      <% end %>
+    <% end %>
+  </div>
+</div>
